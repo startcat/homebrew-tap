@@ -1,8 +1,8 @@
 class Tria < Formula
   desc "Sort documents with AI, never deleting or overwriting anything"
   homepage "https://tria.lyn.cat"
-  url "https://github.com/startcat/tria/releases/download/v1.2.0/tria-1.2.0-macos.tar.gz"
-  sha256 "b443eca118430fc93809a8d009d29eba1fa4f38e06d1c79f201e1fe286c5e64c"
+  url "https://github.com/startcat/tria/releases/download/v1.2.1/tria-1.2.1-macos.tar.gz"
+  sha256 "a9e66428dcf023cfd7b5dcfc25276a50e2c6b95ebb78cd25e0cb0206d014f3da"
   license "Apache-2.0"
 
   depends_on macos: :sonoma
